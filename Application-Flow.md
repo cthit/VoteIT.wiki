@@ -7,4 +7,4 @@
 6. User gets error _(back to step 5)_ or gets shown a "Awaiting result"-screen.
 7. When all Users has voted, Admin ends voting session.
 8. The result is displayed for everyone.
-9. If voting sessions left, go back to step 3.
+9. If voting sessions left, go back to step 4.
