@@ -7,4 +7,4 @@
 7. _User_ receives error _(back to step 5)_, or is shown a "Awaiting result"-screen.
 8. When all _Users_ have placed their vote, _Admin_ ends the voting session.
 9. The result is displayed for everyone that placed a vote.
-10. If further decisisions should be decided by voteIT, go back to step 4.
+10. If further decisions should be decided by voteIT, go back to step 4.
