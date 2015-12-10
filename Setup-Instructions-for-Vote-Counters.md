@@ -15,3 +15,8 @@
 1. Sign in to `/admin` with the password they set during configuration of the server.
 2. Generates [one-time passwords (_OTP_)](https://en.wikipedia.org/wiki/One-time_password) for all intended users.
 3. Print and distribute _OTP_:s to users.
+
+## After all votes are over
+* Check the log for suspicions activity eg more deployments
+* Destroy the server
+* Destroy the forked VoteIT 
