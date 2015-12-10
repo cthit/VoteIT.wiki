@@ -5,9 +5,10 @@
 ## Heroku
 * Create Heroku account (or sign in).
 * Create application with a name like
-"sektionsmote-2015-08-10".
+"sektionsmote-2015-12-07".
 * Connect Heroku account with GitHub and find the forked repo.
 * Set environment variables `PASSWORD`, `NUM_USERS` and `CODES_PER_USER`.
+![](http://f.cl.ly/items/2n1v3i453i3g2O323R1J/Screen%20Shot%202015-12-10%20at%2013.32.07.png)
 * Deploy the app!
 
 ## VoteIT
