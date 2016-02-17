@@ -11,7 +11,7 @@ Number of voters in a meeting is maximum 650 how many that is writen in itsektio
 so maximum number of real codes is 650*50=32500
 
 so the probebility that bruteforce whit full knowlege  32500/4,605366584×10¹⁵ = 7.056984369 × 10^-12
-The software going in to lockdown mode when numberOfinvalidVotes > 50000
+The software going in to lockdown mode when numberOfinvalidVotes > 50000 [(ref)](https://github.com/cthit/VoteIT/blob/master/app.js#L46)
 
 And you have 50000 tries  7.056984369 × 10^-12 *5000=3.5284921845 × 10^-8
 
