@@ -1,4 +1,4 @@
-It uses 55 different characters in creation of the codes.
+VoteIT uses 55 different characters in creation of the codes.
 LengthOfCodes is default 9 characters.
 
 so key complexity  55^9 = 4,605366584×10¹⁵
