@@ -15,4 +15,4 @@ The software going in to lock down mode when numberOfinvalidVotes > 50000 [(ref)
 
 And you have 50000 tries 7.056984369 × 10^-12 *5000=3.5284921845 × 10^-8
 
-so the probability that the software can get one incorrect vote through bruteforce is 2.18776879348121 × 10^-8
+so the probability that the software can get one correct vote through bruteforce is 2.18776879348121 × 10^-8
