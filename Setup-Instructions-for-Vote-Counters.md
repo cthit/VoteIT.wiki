@@ -24,11 +24,14 @@
 ## Also necessary
 The Heroku app will time out after 30 minutes of inactivity. This means all codes will become invalid if no one accesses the app. To keep it alive, the following shell script might help (it just requests a page from the server every minute). Run it and **keep it alive** by either not closing the shell, or running it in a screen.
 
-    SERVERNAME="sektionsmote-2015-12-07" # Or whatever name you gave it.
-    while true; do
-        curl -s https://${SERVERNAME}.herokuapp.com/health-check
-        sleep 60
-    done
+```bash
+SERVERNAME="sektionsmote-2015-12-07" # Or whatever name you gave it.
+while true; do
+    curl -s https://${SERVERNAME}.herokuapp.com/health-check
+    sleep 60
+done
+```
+
 ## After all votes are over
 * Check the log for suspicions activity eg more deployments
 * Destroy the server
