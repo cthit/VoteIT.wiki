@@ -17,6 +17,10 @@
 2. Generates [one-time passwords (_OTP_)](https://en.wikipedia.org/wiki/One-time_password) for all intended users.
 3. Print and distribute _OTP_:s to users.
 
+### (Optional)
+- Check out the rawResults (`Show raw result`) from the previous voting session
+- Only available when the voting session has closed
+
 ## Also necessary
 The Heroku app will time out after 30 minutes of inactivity. This means all codes will become invalid if no one accesses the app. To keep it alive, the following shell script might help (it just requests a page from the server every minute). Run it and **keep it alive** by either not closing the shell, or running it in a screen.
 
