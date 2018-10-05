@@ -9,6 +9,7 @@
 ![](http://f.cl.ly/items/0U1I121Z3i1G073c0o1T/Screen_Shot_2015-12-10_at_16_55_26.png)
 * Connect Heroku account with GitHub and find the forked repo.
 * Set config vars `PASSWORD`, `NUM_USERS` and `CODES_PER_USER`.
+* Worth noting is that you should add extra 'NUM_USERS', since some of them might get lost in printing. 
 ![](http://f.cl.ly/items/1k3W2v1y1j2z0R3d3g1W/Screen_Shot_2015-12-10_at_13_32_07.png)
 * Deploy the app!
 
