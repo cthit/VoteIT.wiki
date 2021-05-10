@@ -4,6 +4,7 @@
 
 ## Heroku
 * Create Heroku account (or sign in).
+* Go to https://dashboard.heroku.com/apps
 * Create application with a name like
 "sektionsmote-2015-12-07".
 ![](http://f.cl.ly/items/0U1I121Z3i1G073c0o1T/Screen_Shot_2015-12-10_at_16_55_26.png)
