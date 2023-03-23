@@ -31,9 +31,12 @@ In the following dialogue, click on your username, and then press **Only Select 
 
 You should be redirected to the previous page, but now have **_Your Username_/VoteIT** available to connect. Press connect. ![image](https://user-images.githubusercontent.com/46903500/208371028-4438f79c-d9a8-4d62-acca-cca397f8e73d.png)
 
-At this point you should be brought to a page for deploying the service. Fill in with the following information, but change **sektionsmote-year-month-day** to the correct date of the meeting, **for example _sektionsmote-2022-12-08_**.
+At this point you should be brought to a page for deploying the service, that looks something like this:
+![image](https://user-images.githubusercontent.com/46903500/227141615-e750c5c4-4a62-4375-b493-50d82ec43442.png)
 
-![image](https://user-images.githubusercontent.com/46903500/208372661-54821bb5-02ee-4b68-9b83-112bccf03076.png)
+Update it to look like the following, but change **sektionsmote-year-month-day** to the correct date of the meeting, **for example _sektionsmote-2022-12-08_**.
+
+![image](https://user-images.githubusercontent.com/46903500/227142461-8b87fcdb-d70e-4622-821b-c9fec8038361.png)
 
 Then make sure you use the **Free Option**.
 
