@@ -1,1 +1,1 @@
-#REDIRECT [[Setup-Instructions-for-Tellers]]
+[[Setup-Instructions-for-Tellers]]
